@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>untuk sayangku</title>
+  <!-- PWA / iOS meta -->
+  <meta name="theme-color" content="#ff6b81">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Gombal">
+  <link rel="apple-touch-icon" href="https://via.placeholder.com/192.png/ff6b81/ffffff?text=G">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.9.6/lottie.min.js" defer></script>
+  <script src="app.js" defer></script> 
+</head>
+<body>
+  <main class="container">
+    <h1> untuk shearly 💘</h1>
+    <div id="card" class="card">
+      <div class="profile">
+        <img src="searly.jpg" alt="Shearly" class="partner-photo" id="partnerPhoto">
+        <div class="profile-meta">
+          <div id="partnerName" class="partner-name" title="Klik untuk ganti nama">Shearly</div>
+        </div>
+      </div>
+
+      <div class="anim-wrap">
+        <div id="anim" class="anim"></div>
+        <div id="reactAnimImut" class="react-anim" aria-hidden="true"></div>
+        <div id="reactAnimNakal" class="react-anim" aria-hidden="true"></div>
+      </div>
+      <div id="phrase" class="phrase"></div>
+      <div class="controls">
+        <button id="gombal">Klik Ini</button>
+        <button id="fav" title="Simpan favorit">★</button>
+        <button id="share">Share</button>
+        <button id="themeToggle">Tema</button>
+        <button id="installBtn" class="small" style="display:none">Pasang</button>
+      </div>
+      <div id="installHint" class="install-hint" style="display:none">Untuk memasang di iPhone: tekan <strong>Bagikan → Tambah ke Layar Utama</strong> di Safari.</div> 
+    </div>
+
+    <section class="favorites">
+      <h2>Favorit ❤️</h2>
+      <ul id="favList"></ul>
+    </section>
+
+
+  </main>
+
+  <!-- Simple inline icon for manifest fallback -->
+</body>
+</html>
